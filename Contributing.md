@@ -7,6 +7,3 @@
 5. Describe what changed and why in the pull request.
 
 Never commit `.env`, keys or wallet secrets.
-
-
-Thank You!

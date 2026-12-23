@@ -1,0 +1,76 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1796189660359,
+      "tag": "0000_create_chat_threads_and_messages",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1796189742585,
+      "tag": "0001_create_profiles",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1796247059351,
+      "tag": "0002_agents_and_conversation_search",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "7",
+      "when": 1796613118226,
+      "tag": "0003_homepage_demo_limits",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "7",
+      "when": 1797019654255,
+      "tag": "0004_shared_agents",
+      "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "7",
+      "when": 1797022856546,
+      "tag": "0005_agent_activity_stats",
+      "breakpoints": true
+    },
+    {
+      "idx": 6,
+      "version": "7",
+      "when": 1797102086714,
+      "tag": "0006_agent_knowledge_and_greeting",
+      "breakpoints": true
+    },
+    {
+      "idx": 7,
+      "version": "7",
+      "when": 1797126668127,
+      "tag": "0007_token_credits_and_agent_tiers",
+      "breakpoints": true
+    },
+    {
+      "idx": 8,
+      "version": "7",
+      "when": 1797127591469,
+      "tag": "0008_agent_advanced_settings_and_burn_feed",
+      "breakpoints": true
+    },
+    {
+      "idx": 9,
+      "version": "7",
+      "when": 1797133981970,
+      "tag": "0009_community_gallery",
+      "breakpoints": true
+    }
+  ]
+}
